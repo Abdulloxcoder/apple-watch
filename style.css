@@ -1,0 +1,236 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1270px;
+    padding: 0 10px;
+    margin: 0 auto;
+}
+
+.flexbox {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav-list {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-list a {
+    text-decoration: none;
+    color: black;
+    width: 270;
+    height: 23;
+    opacity: 1;
+    gap: 30px;
+
+}
+
+.nav-btn {
+    width: 149;
+    height: 23;
+    opacity: 1;
+    border: none;
+    background-color: transparent;
+    color: #666666;
+    border-bottom: 2px solid #333333;
+    padding-bottom: 4px;
+
+}
+
+/* main */
+
+.hero {
+    margin-top: 79px;
+}
+
+.hero-parent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 245px;
+}
+
+.hero-title {
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 120%;
+    color: #000000;
+    margin-bottom: 30px;
+}
+
+.hero-text {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: #777777;
+    border-left: 2px solid #888888;
+    margin-bottom: 30px;
+    padding-left: 40px;
+}
+
+.base-btn {
+    width: 260;
+    height: 51;
+    opacity: 1;
+    padding: 12px;
+    background-color: #EA625C;
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 150%;
+    letter-spacing: 0px;
+    text-align: center;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}
+
+.hero-left {
+    width: 490px;
+    height: 291px;
+}
+
+/* info */
+
+.info {
+    margin-top: 70px;
+    margin-bottom: 20px;
+}
+
+.card-parent {
+    max-width: 1000px;
+    display: flex;
+    gap: 80px;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.cards {
+    width: 280px;
+    height: 253px;
+}
+
+.card-title {
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 150%;
+    text-transform: uppercase;
+    color: #222222;
+    margin-bottom: 30px;
+}
+
+.card-text {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 160%;
+    color: #333333;
+    margin-bottom: 20px;
+}
+
+.square {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 10px;
+}
+
+.minis {
+    width: 8px;
+    height: 8px;
+    background-color: #dddddd;
+}
+
+.cards button {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 160%;
+    text-transform: uppercase;
+    color: #EA625C;
+    border: none;
+    background-color: transparent;
+}
+
+.line {
+    width: 60px;
+    height: 4px;
+    background-color: #EA625C;
+}
+
+/* brand */
+
+.brand {
+    margin-top: 70px;
+}
+
+.brand-con {
+    width: 1000px;
+    display: flex;
+    align-items: start;
+    margin: 0 auto;
+}
+
+/* runners */
+
+.runner {
+    margin-top: 70px;
+    margin-bottom: 10px;
+}
+
+.runner-content {
+    width: 1250px;
+    height: 830.186279296875px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-image: url('./img/runners\ 1\ \(2\).png');
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+}
+
+.titles {
+    margin-right: 125px;
+}
+
+.runner-title {
+    width: 490px;
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 120%;
+    margin-bottom: 20px;
+}
+
+.runner-text {
+    width: 490px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    border-left: 2px solid #ffffff;
+    padding-left: 30px;
+    margin-bottom: 30px;
+}
